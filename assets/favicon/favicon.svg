@@ -1,0 +1,28 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="purple" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6B3FA0"/>
+      <stop offset="100%" stop-color="#3E1F63"/>
+    </linearGradient>
+  </defs>
+
+  <!-- fundo -->
+  <circle cx="50" cy="50" r="50" fill="url(#purple)"/>
+
+  <!-- halo de luz (ponto do i) -->
+  <circle cx="62" cy="34" r="13" fill="url(#glow)"/>
+  <circle cx="62" cy="34" r="6" fill="#FFFFFF"/>
+
+  <!-- L (maiúsculo, mais alto) -->
+  <path d="M38,29 L38,71 L54,71"
+        fill="none" stroke="#FFFFFF" stroke-width="7.5"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- i (minúsculo, haste um pouco mais longa) -->
+  <line x1="62" y1="45" x2="62" y2="71"
+        stroke="#FFFFFF" stroke-width="7.5" stroke-linecap="round"/>
+</svg>

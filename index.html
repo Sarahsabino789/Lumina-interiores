@@ -11,24 +11,30 @@
   <meta name="keywords" content="consultoria de interiores, design de interiores Rio de Janeiro, ambientação residencial, decoração RJ, consultoria de decoração online">
   <meta name="author" content="Lumina Interiores &amp; Conceito">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://luminainteriores.com.br/">
+  <link rel="canonical" href="https://lumina-interiores.netlify.app/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://luminainteriores.com.br/">
+  <meta property="og:url" content="https://lumina-interiores.netlify.app/">
   <meta property="og:title" content="Lumina Interiores &amp; Conceito — Design de Interiores no Rio de Janeiro">
   <meta property="og:description" content="Consultoria residencial premium para transformar sua casa com clareza estética, funcionalidade e segurança nas escolhas. Atendimento no Rio e online.">
-  <meta property="og:image" content="https://luminainteriores.com.br/image_hero.jpg">
+  <meta property="og:image" content="https://lumina-interiores.netlify.app/assets/images/hero-img.webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Lumina Interiores &amp; Conceito">
 
+   <!-- Favicon -->
+  <link rel="icon" type="image/x-icon" href="assets/favicon/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon/favicon-16x16.png">
+
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Lumina Interiores &amp; Conceito">
   <meta name="twitter:description" content="Consultoria de design de interiores residencial premium no Rio de Janeiro.">
-  <meta name="twitter:image" content="https://luminainteriores.com.br/image_hero.jpg">
+  <meta name="twitter:image" content="https://lumina-interiores.netlify.app/assets/images/hero-img.webp">
 
   <!-- ═══ Fonts ════════════════════════════════════════════════════ -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,9 +50,10 @@
     href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
 
   <!-- ═══ links ══════════════════════════════════ -->
-   <link rel="stylesheet" href="assets/css/global.css">
+   <link rel="stylesheet" href="assets/css/mobile.css">
     <link rel="stylesheet" href="assets/css/home.css">
     <link rel="stylesheet" href="assets/css/animation.css">
+
 
   <!-- Schema Markup -->
   <script type="application/ld+json">
@@ -55,10 +62,10 @@
     "@type": "ProfessionalService",
     "name": "Lumina Interiores & Conceito",
     "description": "Consultoria de design de interiores e ambientação residencial premium no Rio de Janeiro, com atendimento presencial e online.",
-    "url": "https://luminainteriores.com.br",
+    "url": "https://lumina-interiores.netlify.app",
     "telephone": "+55-21-99876-5432",
     "email": "contato@luminainteriores.com.br",
-    "image": "https://luminainteriores.com.br/image_hero.jpg",
+    "image": "https://lumina-interiores.netlify.app/assets/images/hero-img.webp",
     "priceRange": "$$",
     "address": {
       "@type": "PostalAddress",
@@ -85,23 +92,21 @@
 
 <body>
 
-  <!-- ═══ RETIRAR DEPOIS ════════════════════════════════════════════════════ 
-   <dialog id="pl" class="preloader" open>
-    <img src="assets/images/preloader 430.webp" alt="Carregando lumina interiores">
-  </dialog>-->
 
   <!-- Skip to content (acessibilidade) -->
   <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
 
   <!-- ═══ HEADER ══════════════════════════════════════════════════ -->
-  <header class="site-header" role="banner">
+  <header  id="header" class="site-header" role="banner">
     <div class="lumina-container">
       <div class="flex items-center justify-between gap-6 py-4">
 
         <!-- Logo -->
         <a href="#topo" class="inline-flex items-center gap-3 min-h-[44px] rounded-full px-2 py-1"
            aria-label="Lumina Interiores & Conceito — ir para o topo">
-          <span class="logo-mark" aria-hidden="true">LI</span>
+          <span class="logo-mark" aria-hidden="true">
+            <img src="assets/images/img-logo.webp" alt="Imagem da logo" class="pt-2">
+          </span>
           <span>
             <strong class="block font-display text-[1.05rem] font-bold leading-tight text-n-900"
                     style="font-family:var(--font-display)">Lumina Interiores</strong>
@@ -117,6 +122,10 @@
           <a href="#faq"          class="nav-link">FAQ</a>
           <a href="#contato"      class="nav-link">Contato</a>
         </nav>
+
+        <button  id="darkpage" class="btn btn-dark">
+          <svg width="30" height="30"  fill="#ffffff" viewBox="0 0 35 35" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg"><path d="M18.44 34.68a18 18 0 0 1-2.94-.24 18.18 18.18 0 0 1-15-20.86A18.06 18.06 0 0 1 9.59.63a2.42 2.42 0 0 1 2.61.16 2.39 2.39 0 0 1 1 2.41l-1.3-.1 1.23.22A15.66 15.66 0 0 0 23.34 21a15.8 15.8 0 0 0 8.47.53A2.44 2.44 0 0 1 34.47 25a18.18 18.18 0 0 1-16.03 9.68M10.67 2.89a15.67 15.67 0 0 0-5 22.77A15.66 15.66 0 0 0 32.18 24a18.5 18.5 0 0 1-9.65-.64A18.18 18.18 0 0 1 10.67 2.89"/></svg>Dark Mode
+        </button>
 
         <!-- CTA desktop (aparece ao rolar) -->
         <a href="https://wa.me/5521998765432"
@@ -145,7 +154,7 @@
           <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
                fill="none" stroke="currentColor" stroke-width="2"
                stroke-linecap="round" stroke-linejoin="round" id="icon-close" aria-hidden="true"
-               class="hidden">
+               class="hidden dark-svg-toogle">
             <line x1="18" y1="6"  x2="6"  y2="18"/>
             <line x1="6"  y1="6"  x2="18" y2="18"/>
           </svg>
@@ -153,7 +162,7 @@
       </div>
 
       <!-- Menu mobile -->
-      <nav id="mobile-nav" class="mobile-nav" aria-label="Navegação mobile">
+      <nav id="mobile-nav" class="mobile-nav dark-nav" aria-label="Navegação mobile">
         <div class="lumina-container flex flex-col gap-1">
           <a href="#diferenciais" class="mobile-nav-link">Diferenciais</a>
           <a href="#processo"     class="mobile-nav-link">Processo</a>
@@ -161,10 +170,11 @@
           <a href="#faq"          class="mobile-nav-link">FAQ</a>
           <a href="#contato"      class="mobile-nav-link">Contato</a>
           <a href="https://wa.me/5521998765432"
-             data-wa-message="Olá, quero entender como funciona a consultoria da Lumina Interiores."
-             class="btn btn-primary mt-2 w-full justify-center">
-            Falar no WhatsApp
-          </a>
+           data-wa-message="Olá, quero entender como funciona a consultoria da Lumina Interiores & Conceito."
+           class="mobile-nav-link"
+           aria-label="Falar no WhatsApp com a Lumina Interiores">
+          Falar no WhatsApp
+        </a>
         </div>
       </nav>
     </div>
@@ -195,7 +205,7 @@
               <span class="badge badge-primary self-start">Rio de Janeiro e atendimento online</span>
 
               <ul class="grid grid-cols-2 gap-3" aria-label="Pontos centrais do serviço">
-                <li class="list-chip reveal reveal-delay-1">
+                <li class="list-chip reveal reveal-delay-1 darkstubborncards">
                   <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
                        fill="none" stroke="currentColor" stroke-width="2"
                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -205,7 +215,7 @@
                   </svg>
                   Leitura completa do ambiente
                 </li>
-                <li class="list-chip reveal reveal-delay-2">
+                <li class="list-chip reveal reveal-delay-2 darkstubborncards">
                   <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
                        fill="none" stroke="currentColor" stroke-width="2"
                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -215,7 +225,7 @@
                   </svg>
                   Paleta, materiais e composição
                 </li>
-                <li class="list-chip reveal reveal-delay-3">
+                <li class="list-chip reveal reveal-delay-3 darkstubborncards">
                   <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
                        fill="none" stroke="currentColor" stroke-width="2"
                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -225,7 +235,7 @@
                   </svg>
                   Layout pensado para a rotina
                 </li>
-                <li class="list-chip reveal reveal-delay-4">
+                <li class="list-chip reveal reveal-delay-4 darkstubborncards ">
                   <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
                        fill="none" stroke="currentColor" stroke-width="2"
                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -271,15 +281,15 @@
 
         <!-- Faixa de confiança -->
         <div class="grid sm:grid-cols-3 gap-4 mt-8" role="list" aria-label="Sinais de confiança">
-          <div class="trust-card animate-stagger-up" role="listitem">
+          <div class="trust-card animate-stagger-up darkstubborncards" role="listitem">
             <span class="trust-kicker">Consultoria premium</span>
             <p>Ambientação residencial com leitura sensível e contemporânea.</p>
           </div>
-          <div class="trust-card animate-stagger-up" role="listitem">
+          <div class="trust-card animate-stagger-up darkstubborncards" role="listitem">
             <span class="trust-kicker">Atendimento direto</span>
             <p>WhatsApp ativo no horário comercial, com retorno objetivo.</p>
           </div>
-          <div class="trust-card animate-stagger-up" role="listitem">
+          <div class="trust-card animate-stagger-up darkstubborncards" role="listitem">
             <span class="trust-kicker">Base local</span>
             <p>Escritório no Centro do Rio para atendimento com credibilidade.</p>
           </div>
@@ -295,7 +305,7 @@
           <!-- Painel roxo -->
           <div class="card-purple reveal p-[clamp(1.5rem,4vw,2.5rem)]">
             <div class="flex flex-wrap items-center gap-3">
-              <h2 id="diff-heading" class="t-h2 text-white focus-in-expand-fwd">Ambientes com intenção</h2>
+              <h2 id="diff-heading" class="t-h2 text-white">Ambientes com intenção</h2>
               <span class="badge badge-white">Decisões mais seguras</span>
             </div>
             <p class="mt-6 text-[1.05rem] leading-[1.78] max-w-[56ch]"
@@ -322,7 +332,7 @@
 
           <!-- Cards empilhados -->
           <div class="grid gap-5">
-            <article class="card reveal p-6">
+            <article class="card flip-in-hor-top p-6">
               <div class="flex items-start gap-4">
                 <span class="icon-ring" aria-hidden="true">
                   <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
@@ -339,7 +349,7 @@
                 </div>
               </div>
             </article>
-            <article class="card reveal reveal-delay-1 p-6">
+            <article class="card flip-in-hor-top p-6">
               <div class="flex items-start gap-4">
                 <span class="icon-ring" aria-hidden="true">
                   <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
@@ -356,7 +366,7 @@
                 </div>
               </div>
             </article>
-            <article class="card reveal reveal-delay-2 p-6">
+            <article class="card flip-in-hor-top p-6">
               <div class="flex items-start gap-4">
                 <span class="icon-ring" aria-hidden="true">
                   <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
@@ -383,8 +393,8 @@
       <div class="lumina-container">
         <div class="grid md:grid-cols-[7fr_5fr] gap-8 items-center">
 
-          <!-- Steps — order-first no mobile, segundo no desktop via order -->
-          <div class="order-2 md:order-first">
+         
+          <div>
             <div class="flex flex-wrap items-center gap-3 mb-5 reveal">
               <h2 id="processo-heading" class="t-h2 text-n-900">Como funciona</h2>
               <span class="badge badge-primary">4 etapas</span>
@@ -536,7 +546,7 @@
                alt="Ambiente residencial conceito com composição refinada, paleta em tons de roxo e branco, iluminação estratégica e mobiliário selecionado pela Lumina Interiores."
                width="1180" height="620"
                loading="lazy" decoding="async"
-               class="w-full max-h-[620px] object-cover block">
+               class="w-full max-h-[620px] object-cover block mobile-img">
           <figcaption class="showcase-caption">
             <div>
               <p class="font-display text-[clamp(1.1rem,2.5vw,1.6rem)] font-bold text-white leading-tight"
@@ -563,7 +573,7 @@
         </figure>
 
         <div class="grid sm:grid-cols-3 gap-4 mt-5">
-          <div class="showcase-chip reveal reveal-delay-1">
+          <div class="showcase-chip reveal reveal-delay-1 darkstubborncards">
             <span class="showcase-chip-icon" aria-hidden="true">
               <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24"
                    fill="none" stroke="currentColor" stroke-width="2"
@@ -574,7 +584,7 @@
             </span>
             <span class="text-[.88rem] font-semibold text-n-900">Paleta curada</span>
           </div>
-          <div class="showcase-chip reveal reveal-delay-2">
+          <div class="showcase-chip reveal reveal-delay-2 darkstubborncards">
             <span class="showcase-chip-icon" aria-hidden="true">
               <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24"
                    fill="none" stroke="currentColor" stroke-width="2"
@@ -585,7 +595,7 @@
             </span>
             <span class="text-[.88rem] font-semibold text-n-900">Iluminação em camadas</span>
           </div>
-          <div class="showcase-chip reveal reveal-delay-3">
+          <div class="showcase-chip reveal reveal-delay-3 darkstubborncards">
             <span class="showcase-chip-icon" aria-hidden="true">
               <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24"
                    fill="none" stroke="currentColor" stroke-width="2"
@@ -612,7 +622,7 @@
               <span class="badge badge-primary">Casa mais coerente</span>
             </div>
             <ul class="grid gap-3" aria-label="Benefícios da consultoria">
-              <li class="benefit-row reveal reveal-delay-1">
+              <li class="benefit-row reveal reveal-delay-1 darkstubborncards">
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
                      fill="none" stroke="currentColor" stroke-width="2.5"
                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -620,7 +630,7 @@
                 </svg>
                 Menos compras impulsivas e mais decisões com direção estética.
               </li>
-              <li class="benefit-row reveal reveal-delay-2">
+              <li class="benefit-row reveal reveal-delay-2 darkstubborncards">
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
                      fill="none" stroke="currentColor" stroke-width="2.5"
                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -628,7 +638,7 @@
                 </svg>
                 Ambientes com leitura mais leve, acolhedora e funcional.
               </li>
-              <li class="benefit-row reveal reveal-delay-3">
+              <li class="benefit-row reveal reveal-delay-3 darkstubborncards">
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
                      fill="none" stroke="currentColor" stroke-width="2.5"
                      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -660,15 +670,15 @@
                 </p>
               </div>
               <div class="grid gap-3">
-                <div class="info-card">
+                <div class="info-card puff-in-hor darkstubborncards">
                   <span class="info-label">CNPJ</span>
                   <p>48.293.104/0001-52</p>
                 </div>
-                <div class="info-card">
+                <div class="info-card puff-in-hor darkstubborncards">
                   <span class="info-label">Endereço</span>
                   <p>Av. das Orquídeas, 450 — Sala 12, Centro, Rio de Janeiro, RJ</p>
                 </div>
-                <div class="info-card">
+                <div class="info-card puff-in-hor darkstubborncards">
                   <span class="info-label">Horário</span>
                   <p>Segunda a Sexta, das 09h às 18h</p>
                 </div>
@@ -687,35 +697,35 @@
           <span class="badge badge-primary">Resposta objetiva</span>
         </div>
         <div class="grid gap-3" role="list">
-          <details class="faq animate-stagger" open>
+          <details class="faq animate-stagger-up darkstubborncards" open>
             <summary>Primeira conversa</summary>
             <div class="faq-body">
               A primeira troca serve para entender o momento da casa, o ambiente prioritário
               e o tipo de transformação desejada antes da proposta consultiva.
             </div>
           </details>
-          <details class="faq  animate-stagger">
+          <details class="faq animate-stagger-up darkstubborncards">
             <summary>Atendimento online</summary>
             <div class="faq-body">
               Sim. O formato pode acontecer online ou de forma híbrida, mantendo direção
               visual, curadoria e orientação prática por etapas.
             </div>
           </details>
-          <details class="faq animate-stagger">
+          <details class="faq animate-stagger-up darkstubborncards">
             <summary>Prazos de entrega</summary>
             <div class="faq-body">
               O prazo varia conforme escopo e quantidade de ambientes, mas a proposta
               sempre esclarece etapas, entregáveis e sequência recomendada.
             </div>
           </details>
-          <details class="faq animate-stagger">
+          <details class="faq animate-stagger-up darkstubborncards">
             <summary>Compras e execução</summary>
             <div class="faq-body">
               A consultoria orienta prioridades, materiais e composição para que a
               execução avance com mais segurança e coerência visual.
             </div>
           </details>
-          <details class="faq animate-stagger">
+          <details class="faq animate-stagger-up darkstubborncards">
             <summary>Posso contratar apenas para um cômodo?</summary>
             <div class="faq-body">
               Sim, a consultoria pode ser feita por ambiente. Avaliamos a necessidade
@@ -818,6 +828,17 @@
       </div>
     </div>
   </footer>
+  <a href="https://wa.me/5521998765432"
+   data-wa-message="Olá, quero entender como funciona a consultoria da Lumina Interiores & Conceito."
+   class="whatsapp-float"
+   target="_blank" rel="noopener"
+   aria-label="Falar no WhatsApp">
+  <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24"
+       fill="none" stroke="currentColor" stroke-width="2"
+       stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+  </svg>
+</a>
   <script src="assets/js/script.js"></script>
   </body>
   </html>

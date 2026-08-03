@@ -1,0 +1,184 @@
+/* ============================================
+   MOBILE.CSS — trava de overflow + header responsivo
+   Breakpoint principal: 767px (mesmo limite do md: do Tailwind)
+============================================ */
+
+/* Rede de segurança contra rolagem horizontal */
+html, body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+@media (max-width: 767px) {
+
+  /* header não pode quebrar linha nem deixar os itens de largura
+     fixa (logo e hambúrguer) encolherem até sumir */
+  .site-header .flex.items-center.justify-between {
+    flex-wrap: nowrap;
+    gap: .6rem;
+  }
+
+  /* WhatsApp do header nunca aparece no mobile,
+     mesmo que o JS remova o .hidden no scroll */
+  #header-cta {
+    display: none !important;
+  }
+
+  /* hambúrguer não pode encolher — sempre visível */
+  .nav-toggle {
+    flex-shrink: 0;
+  }
+
+  /* logo pode encolher o texto, mas não pode empurrar o resto pra fora */
+  .site-header a[href="#topo"] {
+    min-width: 0;
+    flex-shrink: 1;
+  }
+  .logo-mark {
+    flex-shrink: 0;
+  }
+  .site-header a[href="#topo"] > span:last-child {
+    min-width: 0;
+    overflow: hidden;
+  }
+  .site-header a[href="#topo"] strong,
+  .site-header a[href="#topo"] > span:last-child > span {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* Dark Mode: compacto, mas ainda com texto legível */
+  #darkpage {
+    flex-shrink: 0;
+    font-size: .8rem;
+    padding: .5rem .8rem;
+    gap: .35rem;
+    min-height: 40px;
+  }
+  #darkpage svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* Celulares médios: texto do Dark Mode encolhe mais */
+@media (max-width: 480px) {
+  #darkpage {
+    font-size: .68rem;
+    padding: .45rem .65rem;
+  }
+  #darkpage svg {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+/* Celulares estreitos: texto vira ícone puro (fica ilegível senão) */
+@media (max-width: 380px) {
+  #darkpage {
+    font-size: 0;      /* zera só o texto — o svg tem px fixo e não é afetado */
+    width: 40px;
+    height: 40px;
+    min-height: 40px;
+    padding: 0;
+    gap: 0;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #darkpage svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .hero-portrait-media img {
+    width: 100% !important;
+    height: 320px !important; /* percentual sem !important não vence o 500px do home.css */
+  }
+}
+
+/* ─── Imagem + texto do card "Ambiente conceito" (showcase-caption) ───
+   ANTES: esse bloco estava aninhado dentro do @media (max-width:380px)
+   acima (faltava fechar a chave), então só funcionava abaixo de 380px.
+   Por isso o texto ficava sobreposto/grande na maioria dos celulares
+   (380–767px) e a imagem parecia pequena. Agora cada media query roda
+   na sua própria faixa de largura, e o texto passa a ficar ABAIXO da
+   imagem (faixa sólida), em vez de flutuar por cima cortando a foto. */
+
+@media (max-width: 767px) {
+  .showcase-figure {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .showcase-figure img {
+    min-height: 360px;
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  }
+
+  .showcase-caption {
+    position: static;
+    background: var(--color-n-900);
+    background-image: none;
+    border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+    padding: 1.5rem 1.25rem 1.75rem;
+    gap: .5rem;
+  }
+  .showcase-caption > div > p:first-of-type {
+    font-size: clamp(1rem, 4vw, 1.3rem);
+  }
+  .showcase-caption > div > p:last-of-type {
+    font-size: .8rem;
+  }
+  .showcase-caption .badge-white {
+    padding: .35em .85em;
+    font-size: .75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .showcase-figure img {
+    min-height: 300px;
+  }
+  .showcase-caption {
+    padding: 1.25rem 1rem 1.5rem;
+  }
+  .showcase-caption > div > p:first-of-type {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .showcase-figure img {
+    min-height: 260px;
+  }
+  .showcase-caption {
+    padding: 1.1rem 1rem 1.4rem;
+  }
+  .showcase-caption > div > p:first-of-type {
+    font-size: .92rem;
+  }
+}
+
+/* Mobile e tablet: preenche 100% da tela, sem cortes */
+    @media (max-width: 1024px) {
+
+      #header-cta {
+        display: none !important;
+      }
+
+  .whatsapp-float {
+    display: block;
+  }
+
+  }
+
+  /* ── Hover apenas em dispositivos com ponteiro preciso ── */
+@media (hover: hover) and (pointer: fine) {
+  .whatsapp-float:hover {
+    transform: scale(1.1) translateY(-2px);
+    box-shadow: 0 14px 36px rgba(37, 211, 102, .48);
+  }
+}

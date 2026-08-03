@@ -108,7 +108,7 @@ const preloader = document.getElementById('pl');
 function hidePreloader() {
   if (!preloader) return;
   preloader.classList.add('hidden');
-  setTimeout(() => preloader.close(), 500);
+  setTimeout(() => preloader.close(), 900); 
 }
 
 if (document.readyState === 'complete') {
@@ -118,3 +118,35 @@ if (document.readyState === 'complete') {
     setTimeout(hidePreloader, 4500);
   });
 }
+
+const darkmode = document.getElementById('darkpage');
+
+darkmode.addEventListener('click', () => 
+  {
+  document.body.classList.toggle('dark');
+
+  document.querySelectorAll('.card').forEach((card) => 
+    {
+    card.classList.toggle('darkcard');
+  }
+)
+  document.querySelectorAll('.darkstubborncards').forEach((card) => {
+    card.classList.toggle('darkcardlist');
+  }); 
+
+  document.getElementById('header').classList.toggle('darkheader');
+
+  darkmode.classList.toggle('btn-dark');
+  darkmode.classList.toggle('btn-off-dark');
+  
+  if (darkmode.classList.contains('btn-dark')) {
+    
+       darkmode.innerHTML = '<svg width="30" height="30"  fill="#ffffff" viewBox="0 0 35 35" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg"><path d="M18.44 34.68a18 18 0 0 1-2.94-.24 18.18 18.18 0 0 1-15-20.86A18.06 18.06 0 0 1 9.59.63a2.42 2.42 0 0 1 2.61.16 2.39 2.39 0 0 1 1 2.41l-1.3-.1 1.23.22A15.66 15.66 0 0 0 23.34 21a15.8 15.8 0 0 0 8.47.53A2.44 2.44 0 0 1 34.47 25a18.18 18.18 0 0 1-16.03 9.68M10.67 2.89a15.67 15.67 0 0 0-5 22.77A15.66 15.66 0 0 0 32.18 24a18.5 18.5 0 0 1-9.65-.64A18.18 18.18 0 0 1 10.67 2.89"/></svg>Dark Mode';
+    darkmode.setAttribute('aria-label', 'Ativar modo escuro');
+  } else {
+    darkmode.innerHTML = '<svg width="25" height="25" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 0 8 4H3v5l-3 3 3 3v6h6l3 3 3-3h6v-6l3-3-3-3V4h-5z" fill="#f39c12"/><path d="M21 11.936a9 9 0 1 1-18 0 9 9 0 0 1 18 0" fill="#f1c40f"/></svg>Light Mode';
+     darkmode.setAttribute('aria-label', 'Ativar modo claro');
+  }
+
+  document.getElementById('icon-menu').classList.toggle('dark-toogle');
+})
